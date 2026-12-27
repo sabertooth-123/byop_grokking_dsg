@@ -6,7 +6,7 @@ training_conf_rf = {
             'zero_teacher': True,
             'm_student': 5000,
             'n_iters': 1000000,
-            'n_rounds': 1,
+            'n_rounds': 50,
             'ntk_init': False,
             'step_size': 1,
             'weight_decay': 0.00001,
